@@ -1,0 +1,22 @@
+{
+  "name": "lab-7-07-typescript-weather",
+  "version": "1.0.0",
+  "description": "TypeScript weather app using the Open-Meteo API.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "typescript",
+    "weather",
+    "open-meteo"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
